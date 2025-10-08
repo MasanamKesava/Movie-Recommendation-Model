@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommendation System</title>
+    <link rel="stylesheet" href="style2.css">
+    
+</head>
+<body>
+    <div class="container">
+        <h1>Movie Recommendation System</h1>
+
+        <!-- Genre Selection Section -->
+        <div class="genre-selection">
+            <h2>Select a Movie Genre</h2>
+            <select id="genreDropdown" onchange="showRecommendations()">
+                <option value="" disabled selected>Select a genre</option>
+                <option value="action">sukumar</option>
+                <option value="comedy">Comedy</option>
+                <option value="drama">Drama</option>
+                <option value="horror">Horror</option>
+                <option value="scifi">scifi</option>
+            </select>
+        </div>
+
+        <!-- Movie Recommendations Section -->
+        <div class="recommendations" id="recommendations">
+            <h2>Recommended Movies</h2>
+            <div id="movieList">
+                <!-- Movies will be displayed here dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

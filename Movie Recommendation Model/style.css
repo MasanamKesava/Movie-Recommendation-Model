@@ -1,0 +1,98 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("D:\\WORK____\\todays clg work\\kesava\\finish\\joker.jpeg");
+   background-size: cover;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-image: url("E:\\WORK____\\todays clg work\\kesava\\Movie Recommendation Model\\marvel-dc.jpg");
+    background-size: 800px 300px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    text-align: center;
+    color: #f0f0f0;
+}
+
+.genre-selection {
+    margin-top: 20px;
+    text-align: center;
+}
+
+select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.recommendations {
+    margin-top: 30px;
+}
+
+#movieList {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.movie-card {
+    position: relative;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    padding: 15px;
+    width: 180px;
+    text-align: center;
+    margin-bottom: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.movie-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    transition: transform 0.3s;
+}
+
+.movie-card:hover img {
+    transform: scale(1.1);
+}
+
+.movie-details {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.movie-card:hover .movie-details {
+    opacity: 1;
+}
+
+.movie-details p {
+    margin: 5px 0;
+}
